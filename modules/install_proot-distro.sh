@@ -1,3 +1,5 @@
+source ../ui/mensagens.sh
+local distro="$1"
 install() {
-      if proot-distro --help | grep 
+      if proot-distro install $1
 }      
