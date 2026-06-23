@@ -1,6 +1,6 @@
 #!/bin/bash
 
-Ubuntu() {
+ubuntu() {
      proot-distro login ubuntu
 }
 
@@ -13,6 +13,6 @@ termux() {
      exit
 }
 
-termux_docker() {
+termuxdocker() {
      proot-distro login termux-docker
 }
